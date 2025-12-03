@@ -1,0 +1,53 @@
+[debug] Running TaskDef(edu.colorado.csci3155.project3.LoweringTests, org.scalatest.tools.Framework$$anon$1@590c1413, false, [SuiteSelector])
+[debug] Running TaskDef(edu.colorado.csci3155.project3.EvaluationTestsScalar, org.scalatest.tools.Framework$$anon$1@590c1413, false, [SuiteSelector])
+[debug] Running TaskDef(edu.colorado.csci3155.project3.EvaluationTestsMatrices, org.scalatest.tools.Framework$$anon$1@590c1413, false, [SuiteSelector])
+[debug] Running TaskDef(edu.colorado.csci3155.project3.DimCheckTests, org.scalatest.tools.Framework$$anon$1@590c1413, false, [SuiteSelector])
+[info] EvaluationTestsScalar:
+[info] - Test evaluation of simple addition
+[info] - Test evaluation of multiplication and addition
+[info] - Test evaluation of ReLU activation
+[info] - Test evaluation of Sigmoid activation
+[info] - Test evaluation of Softmax
+[info] - Test evaluation with ScalarInput and ScalarScalarParam
+[info] - Test evaluation of Tanh activation
+[info] - Test evaluation of nested expressions
+[info] - Test VCat evaluation
+[info] DimCheckTests:
+[info] - Input Test
+[info] - Params Test
+[info] - Addition Test
+[info] - Addition Error Test
+[info] - Multiplication Test
+[info] - Multiplication Error Test
+[info] - Transpose Test
+[info] - HCat Test
+[info] - HCat Error Test
+[info] - VCat Test
+[info] - VCat Error Test
+[info] - Activation Test
+[info] - Softmax Test
+[info] - Dimension check # 1
+[info] - Dimension check # 2
+[info] EvaluationTestsMatrices:
+[info] - Test evaluation of Matrix Addition
+[info] - Evaluation of Matrix Multiplication
+[info] - Evaluation of Matrix Relu function
+[info] - Evaluation of Matrix Softmax function
+[info] - Evaluation of Matrix VCat
+[info] - Evaluation of Matrix HCat
+[info] - Evaluation of Matrix Transpose
+[info] LoweringTests:
+[info] - LoweringTest 1 Simple Matrix Add
+[info] - Lowering Test 2: Matrix Mul and ReLU
+[info] - Lowering Test 3: HCat and VCat
+[info] - Lowering Test 4: Softmax
+[info] Run completed in 160 milliseconds.
+[info] Total number of tests run: 35
+[info] Suites: completed 4, aborted 0
+[info] Tests: succeeded 35, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[debug] Passed tests:
+[debug] 	edu.colorado.csci3155.project3.EvaluationTestsMatrices
+[debug] 	edu.colorado.csci3155.project3.DimCheckTests
+[debug] 	edu.colorado.csci3155.project3.EvaluationTestsScalar
+[debug] 	edu.colorado.csci3155.project3.LoweringTests

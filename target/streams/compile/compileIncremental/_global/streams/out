@@ -1,0 +1,6 @@
+[debug] [zinc] IncrementalCompile -----------
+[debug] IncrementalCompile.incrementalCompile
+[debug] previous = Stamps for: 64 products, 7 sources, 2 libraries
+[debug] current source = Set(${BASE}/src/main/scala/edu/colorado/csci3155/project3/MatrixExpressions.scala, ${BASE}/src/main/scala/edu/colorado/csci3155/project3/Optimizer.scala, ${BASE}/src/main/scala/edu/colorado/csci3155/project3/Expressions.scala, ${BASE}/src/main/scala/edu/colorado/csci3155/project3/LearningTest1.scala, ${BASE}/src/main/scala/edu/colorado/csci3155/project3/LinearAlgebra.scala, ${BASE}/src/main/scala/edu/colorado/csci3155/project3/LearningTest2.scala, ${BASE}/src/main/scala/edu/colorado/csci3155/project3/ExpressionZoo.scala)
+[debug] > initialChanges = InitialChanges(Changes(added = Set(), removed = Set(), changed = Set(), unmodified = ...),Set(),Set(),API Changes: Set())
+[debug] No changes

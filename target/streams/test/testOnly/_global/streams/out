@@ -1,0 +1,26 @@
+[debug] Running TaskDef(edu.colorado.csci3155.project3.LoweringTests, org.scalatest.tools.Framework$$anon$1@3d60d8af, false, [SuiteSelector])
+[info] LoweringTests:
+[info] - LoweringTest 1 Simple Matrix Add
+[info] - Lowering Test 2: Matrix Mul and ReLU
+[info] - Lowering Test 3: HCat and VCat *** FAILED ***
+[info]   scala.NotImplementedError: an implementation is missing
+[info]   at scala.Predef$.$qmark$qmark$qmark(Predef.scala:344)
+[info]   at edu.colorado.csci3155.project3.MatrixModelUtilities$.lowerToScalars(MatrixExpressions.scala:371)
+[info]   at edu.colorado.csci3155.project3.MatrixModelUtilities$.$anonfun$16(MatrixExpressions.scala:377)
+[info]   at scala.collection.immutable.Vector1.map(Vector.scala:2141)
+[info]   at scala.collection.immutable.Vector1.map(Vector.scala:386)
+[info]   at edu.colorado.csci3155.project3.MatrixModelUtilities$.lowerToScalars(MatrixExpressions.scala:377)
+[info]   at edu.colorado.csci3155.project3.MatrixModelUtilities$.lower(MatrixExpressions.scala:405)
+[info]   at edu.colorado.csci3155.project3.LoweringTestUtils$.lowerAndTest(LoweringTests.scala:11)
+[info]   at edu.colorado.csci3155.project3.LoweringTests.testFun$proxy3$1(LoweringTests.scala:91)
+[info]   at edu.colorado.csci3155.project3.LoweringTests.$init$$$anonfun$3(LoweringTests.scala:77)
+[info]   ...
+[info] - Lowering Test 4: Softmax
+[info] Run completed in 154 milliseconds.
+[info] Total number of tests run: 4
+[info] Suites: completed 1, aborted 0
+[info] Tests: succeeded 3, failed 1, canceled 0, ignored 0, pending 0
+[info] *** 1 TEST FAILED ***
+[error] Failed tests:
+[error] 	edu.colorado.csci3155.project3.LoweringTests
+[error] (Test / testOnly) sbt.TestsFailedException: Tests unsuccessful

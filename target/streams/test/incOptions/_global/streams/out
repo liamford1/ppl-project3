@@ -1,0 +1,2 @@
+[debug] Created transactional ClassFileManager with tempDir = /Users/liamford/Documents/classes/fall_2025/csci3155/project3_students/target/scala-3.3.6/test-classes.bak
+[debug] Removing the temporary directory used for backing up class files: /Users/liamford/Documents/classes/fall_2025/csci3155/project3_students/target/scala-3.3.6/test-classes.bak
